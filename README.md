@@ -7,15 +7,19 @@ Skills para Claude Code de la materia **Diseño de Aplicaciones 1**.
 | Skill | Descripción |
 |-------|-------------|
 | `clean-code` | Genera código C# siguiendo las prácticas del libro de Robert C. Martin |
-| `tdd` | Implementa funcionalidades usando el ciclo Red-Green-Refactor con MSTest |
+| `test-driven-development` | Implementa funcionalidades usando el ciclo Red-Green-Refactor con MSTest |
 | `refactoring` | Identifica code smells y aplica técnicas de refactoring en C# |
 
 ## Instalación
 
 ```bash
-claude skills install https://github.com/tu-usuario/da1-skills/tree/main/clean-code
-claude skills install https://github.com/tu-usuario/da1-skills/tree/main/tdd
-claude skills install https://github.com/tu-usuario/da1-skills/tree/main/refactoring
+# Clonar el repo
+git clone https://github.com/Gero-dotti/da1-skills.git
+
+# Copiar cada skill a la carpeta de skills de Claude Code
+cp -r da1-skills/clean-code ~/.claude/skills/
+cp -r da1-skills/test-driven-development ~/.claude/skills/
+cp -r da1-skills/refactoring ~/.claude/skills/
 ```
 
 ## Estructura
